@@ -13,6 +13,113 @@
     <meta property="og:image" content="">
 </head>
 <body>
-    
+    <header>
+        <h1>Patrocina</h1>
+        <hr>
+    </header>
+
+    <nav>
+        <h2>Páginas</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sponsor.html">Sponsor</a></li>
+        </ul>
+
+        <hr>
+    </nav>
+
+    <main>
+        <section>
+            <form action="/enviar" method="get">
+                <fieldset>
+                    <legend>Patrocina este proyecto</legend>
+
+                    <br>
+
+                    <section>
+                        <label for="name">Nombre</label>
+                        <input type="text" name="name" id="name">
+                    </section>
+
+                    <br>
+
+                    <section>
+                        <label for="tel">Teléfono</label>
+                        <input type="tel" name="tel" id="tel">
+                    </section>
+
+                    <br>
+
+                    <section>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email">
+                    </section>
+
+                    <br>
+
+                    <section>
+                        <label for="text">¿Por qué quieres patrocinar este proyecto?</label>
+                        
+                    </section>
+
+                    <br>
+                    <textarea name="text" id="text"></textarea>
+
+                    <br>
+
+                    <label for="">¿Qué cantidad deseas aportar?</label>
+                    <br>
+
+                    <section>
+                        <br>
+                        <label for="amount-10">10</label>
+                        <input type="radio" name="amount" id="amount-10" value="10">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-25">25</label>
+                        <input type="radio" name="amount" id="amount-25" value="25">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-50">50</label>
+                        <input type="radio" name="amount" id="amount-50" value="50">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-75">75</label>
+                        <input type="radio" name="amount" id="amount-75" value="75">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-100">100</label>
+                        <input type="radio" name="amount" id="amount-100" value="100">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-200">200</label>
+                        <input type="radio" name="amount" id="amount-200" value="200">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-500">500</label>
+                        <input type="radio" name="amount" id="amount-500" value="500">
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <label for="amount-1000">1000</label>
+                        <input type="radio" name="amount" id="amount-1000" value="1000">
+                    </section>
+
+                    <fieldset>
+                        <legend>Recompensas</legend>
+                        <select name="recompensas" id="recompensas">
+                            <option value="disco-firmado">Disco firmado</option>
+                        </select>
+                    </fieldset>
+
+                </fieldset>
+
+                <br>
+
+                <section>
+                    <button type="submit">Enviar</button>
+                </section>
+            </form>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>Indenfunding</p>
+        <p>Creado por Pablo Villar López</p>
+    </footer>
 </body>
 </html>

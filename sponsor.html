@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sponsor</title>
-    <meta name="description" content="">
+    <title>Patrocina</title>
+    <meta name="description" content="Patrocina aquí a un artista independiente mediante un formulario indicando la cantidad aportar, la razón y la recompensa deseada.">
     <meta name="author" content="Pablo Villar López">
     <meta name="copyright" content="Pablo Villar López 2026">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="...">
-    <meta property="og:description" content="...">
-    <meta property="og:image" content="">
+    <meta property="og:title" content="Indenfunding - Patrocina a un artista">
+    <meta property="og:description" content="Patrocina aquí a un artista independiente indicando la cantidad a aportar y la recompensa deseada.">
+    <!--<meta property="og:image" content="">-->
 </head>
 <body>
     <header>
@@ -38,22 +38,22 @@
                     <br>
 
                     <section>
-                        <label for="name">Nombre</label>
-                        <input type="text" name="name" id="name">
+                        <label for="name">Nombre <abbr title="obligatorio">*</abbr></label>
+                        <input type="text" name="name" id="name" autocomplete="name" maxlength="100" required placeholder="Marcos Gutiérrez Ramírez">
                     </section>
 
                     <br>
 
                     <section>
-                        <label for="tel">Teléfono</label>
-                        <input type="tel" name="tel" id="tel">
+                        <label for="email">Email <abbr title="obligatorio">*</abbr></label>
+                        <input type="email" name="email" id="email" autocomplete="email" placeholder="example@gmail.com" required>
                     </section>
 
                     <br>
 
                     <section>
-                        <label for="email">Email</label>
-                        <input type="email" name="email" id="email">
+                        <label for="tel">Teléfono (opcional)</label>
+                        <input type="tel" name="tel" id="tel" autocomplete="tel" placeholder="600 123 456">
                     </section>
 
                     <br>
@@ -64,44 +64,49 @@
                     </section>
 
                     <br>
-                    <textarea name="text" id="text"></textarea>
+                    <textarea name="text" id="text" placeholder="Me gustaría patrocinar a este artista independiente porque me encanta su música"></textarea>
 
                     <br>
-
-                    <label for="">¿Qué cantidad deseas aportar?</label>
-                    <br>
-
-                    <section>
-                        <br>
-                        <label for="amount-10">10</label>
-                        <input type="radio" name="amount" id="amount-10" value="10">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-25">25</label>
-                        <input type="radio" name="amount" id="amount-25" value="25">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-50">50</label>
-                        <input type="radio" name="amount" id="amount-50" value="50">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-75">75</label>
-                        <input type="radio" name="amount" id="amount-75" value="75">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-100">100</label>
-                        <input type="radio" name="amount" id="amount-100" value="100">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-200">200</label>
-                        <input type="radio" name="amount" id="amount-200" value="200">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-500">500</label>
-                        <input type="radio" name="amount" id="amount-500" value="500">
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <label for="amount-1000">1000</label>
-                        <input type="radio" name="amount" id="amount-1000" value="1000">
-                    </section>
 
                     <fieldset>
-                        <legend>Recompensas</legend>
+                        <legend>¿Qué cantidad deseas aportar?</legend>
+
+                        <label for="amount-10">10</label>
+                        <input type="radio" name="amount" id="amount-10" value="10" required>
+
+                        <label for="amount-25">25</label>
+                        <input type="radio" name="amount" id="amount-25" value="25">
+
+                        <label for="amount-50">50</label>
+                        <input type="radio" name="amount" id="amount-50" value="50">
+
+                        <label for="amount-75">75</label>
+                        <input type="radio" name="amount" id="amount-75" value="75">
+
+                        <label for="amount-100">100</label>
+                        <input type="radio" name="amount" id="amount-100" value="100">
+
+                        <label for="amount-200">200</label>
+                        <input type="radio" name="amount" id="amount-200" value="200">
+
+                        <label for="amount-500">500</label>
+                        <input type="radio" name="amount" id="amount-500" value="500">
+
+                        <label for="amount-1000">1000</label>
+                        <input type="radio" name="amount" id="amount-1000" value="1000">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Recompensa deseada</legend>
                         <select name="recompensas" id="recompensas">
+                            <option value="poster">Póster del artista independiente</option>
                             <option value="disco-firmado">Disco firmado</option>
+                            <option value="camiseta">Camiseta del artista independiente</option>
+                            <option value="taza-regalo">Pack completo de merchandising</option>
+                            <option value="entradas">Entradas para concierto</option>
+                            <option value="entradas-vip">Entradas VIP para concierto</option>
+                            <option value="backstage">Entradas VIP y experiencia Backstage</option>
+                            <option value="gira">Acompañamiento al artista durante la gira</option>
                         </select>
                     </fieldset>
 

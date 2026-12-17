@@ -16,7 +16,6 @@
     <header>
         <h1>Patrocina</h1>
         <p>Aquí podrás indicar qué proyecto quieres patrocinar, la cantidad que deseas aportar y la recompensa que deseas conseguir.</p>
-        <hr>
     </header>
 
     <nav>
@@ -25,9 +24,8 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="sponsor.html">Sponsor</a></li>
+            <li><a href="myaccount.html">Mi cuenta</a></li>
         </ul>
-
-        <hr>
     </nav>
 
     <main>
@@ -36,58 +34,48 @@
                 <fieldset>
                     <legend>Patrocina este proyecto</legend>
 
-                    <br>
-
                     <section>
                         <label for="name">Nombre <abbr title="obligatorio">*</abbr></label>
                         <input type="text" name="name" id="name" autocomplete="name" maxlength="100" required placeholder="Marcos Gutiérrez Ramírez">
                     </section>
-
-                    <br>
 
                     <section>
                         <label for="email">Email <abbr title="obligatorio">*</abbr></label>
                         <input type="email" name="email" id="email" autocomplete="email" placeholder="example@gmail.com" required>
                     </section>
 
-                    <br>
-
                     <section>
                         <label for="tel">Teléfono (opcional)</label>
                         <input type="tel" name="tel" id="tel" autocomplete="tel" placeholder="600 123 456">
                     </section>
-
-                    <br>
 
                     <section>
                         <label for="artistas">¿A qué artista independiente te gustaría patrocinar?</label>
                         
                     </section>
 
-                    <br>
-
-                    <select name="artistas" id="artistas">
+                    <select name="artistas" id="artistas" required>
+                        <option value="">Selecciona un artista</option>
+                        <option value="lucho-rk">Lucho RK</option>
+                        <option value="mvrk">Mvrk</option>
                         <option value="sharif">Sharif</option>
-                        <option value="dorian-gray">Dorian Gray</option>
-                        <option value="gray-dorian">Dorian Gray</option>
-                        <option value="taza-regalo">Dorian Gray</option>
-                        <option value="entradas">Dorian Gray</option>
-                        <option value="entradas-vip">Dorian Gray</option>
-                        <option value="backstage">Dorian Gray</option>
-                        <option value="gira">Dorian Gray</option>
+                        <option value="gldn-hoe">GLDN HOE</option>
+                        <option value="vei-habache">Vei Habache</option>
+                        <option value="sinaka">Sinaka</option>
+                        <option value="daniela-garsal">Daniela Garsal</option>
+                        <option value="gara-duran">Gara Durán</option>
+                        <option value="teo-planell">Teo Planell</option>
+                        <option value="alcala-norte">Alcalá Norte</option>
                     </select>
 
                     <section>
                         <label for="text">¿Por qué quieres patrocinar este proyecto?</label>
                     </section>
 
-                    <br>
                     <textarea name="text" id="text" placeholder="Me gustaría patrocinar a este artista independiente porque me encanta su música"></textarea>
 
-                    <br>
-
                     <fieldset>
-                        <legend>¿Qué cantidad deseas aportar?</legend>
+                        <legend>¿Qué cantidad deseas aportar? <abbr title="obligatorio">*</abbr></legend>
 
                         <label for="amount-10">10</label>
                         <input type="radio" name="amount" id="amount-10" value="10" required>
@@ -130,10 +118,8 @@
 
                 </fieldset>
 
-                <br>
-
                 <section>
-                    <button type="submit">Enviar</button>
+                    <button type="submit">Enviar patrocinio</button>
                 </section>
             </form>
             

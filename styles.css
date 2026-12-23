@@ -1,0 +1,26 @@
+/* Variables and base*/
+:root {
+    --bg-color: #050a17;
+    --surface-color: #0d1e40;
+    --surface-color-alt: #162952;
+    --text-color: #f4f7fb;
+    --text-color-muted: #9cdbf1;
+    --primary-color: #ff6b35;
+    --primary-color-contrast: #050a17;
+    --secondary-color: #22d3ee;
+    --border-color: #3b6ea5;
+
+    --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    --space-1: 0.5rem;
+    --space-2: 0.75rem;
+    --space-3: 1rem;
+    --space-4: 1.5rem;
+    --space-5: 2.5rem;
+    --radius: 0.625rem;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}

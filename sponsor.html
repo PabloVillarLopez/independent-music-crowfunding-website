@@ -11,6 +11,8 @@
     <meta property="og:title" content="Indenfunding - Patrocina a un artista">
     <meta property="og:description" content="Patrocina aquí a un artista independiente indicando la cantidad a aportar y la recompensa deseada.">
     <!--<meta property="og:image" content="">-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon_logo_indenfunding.png" type="image/x-icon">
 </head>
 <body>
     <header>
@@ -29,7 +31,7 @@
     </nav>
 
     <main>
-        <section>
+        <section class="form-section">
             <form action="/enviar" method="get">
                 <fieldset>
                     <legend>Patrocina este proyecto</legend>
@@ -74,32 +76,17 @@
 
                     <textarea name="text" id="text" placeholder="Me gustaría patrocinar a este artista independiente porque me encanta su música"></textarea>
 
-                    <fieldset>
+                    <fieldset class="options-row">
                         <legend>¿Qué cantidad deseas aportar? <abbr title="obligatorio">*</abbr></legend>
 
-                        <label for="amount-10">10</label>
-                        <input type="radio" name="amount" id="amount-10" value="10" required>
-
-                        <label for="amount-25">25</label>
-                        <input type="radio" name="amount" id="amount-25" value="25">
-
-                        <label for="amount-50">50</label>
-                        <input type="radio" name="amount" id="amount-50" value="50">
-
-                        <label for="amount-75">75</label>
-                        <input type="radio" name="amount" id="amount-75" value="75">
-
-                        <label for="amount-100">100</label>
-                        <input type="radio" name="amount" id="amount-100" value="100">
-
-                        <label for="amount-200">200</label>
-                        <input type="radio" name="amount" id="amount-200" value="200">
-
-                        <label for="amount-500">500</label>
-                        <input type="radio" name="amount" id="amount-500" value="500">
-
-                        <label for="amount-1000">1000</label>
-                        <input type="radio" name="amount" id="amount-1000" value="1000">
+                        <label for="amount-10"><input type="radio" name="amount" id="amount-10" value="10" required>10</label>
+                        <label for="amount-25"><input type="radio" name="amount" id="amount-25" value="25">25</label>
+                        <label for="amount-50"><input type="radio" name="amount" id="amount-50" value="50">50</label>
+                        <label for="amount-75"><input type="radio" name="amount" id="amount-75" value="75">75</label>
+                        <label for="amount-100"><input type="radio" name="amount" id="amount-100" value="100">100</label>
+                        <label for="amount-200"><input type="radio" name="amount" id="amount-200" value="200">200</label>
+                        <label for="amount-500"><input type="radio" name="amount" id="amount-500" value="500">500</label>
+                        <label for="amount-1000"><input type="radio" name="amount" id="amount-1000" value="1000">1000</label>
                     </fieldset>
 
                     <fieldset>

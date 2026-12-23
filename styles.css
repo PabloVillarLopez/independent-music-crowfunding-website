@@ -55,3 +55,19 @@ h2 {
 h3 {
     font-size: 1.15rem;
 }
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius:  0.25rem;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: var(--text-color);
+}
+
+:is(a, button, input, select, textarea, summary):focus-visible {
+    outline: 0.1875rem solid var(--secondary-color);
+    outline-offset: 0.1875rem;
+}

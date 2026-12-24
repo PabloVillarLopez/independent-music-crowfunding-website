@@ -205,3 +205,14 @@ details {
     border-radius: var(--space-3);
     padding: var(--space-3);
 }
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style-position: outside;
+    margin-left: var(--space-3);
+}
+
+summary:hover {
+    color: var(--secondary-color);
+}

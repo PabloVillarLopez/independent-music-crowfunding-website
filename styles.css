@@ -231,3 +231,25 @@ details[open] > video {
     grid-column: 1 / -1;
     margin: 0;
 }
+
+details[open] > summary {
+    color: var(--secondary-color);
+    margin-bottom: 0.25rem;
+    margin-left:  var(--space-3);
+}
+
+details[open] > img {
+    display: block;
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+    margin-inline: auto;
+    object-fit: cover;
+    border: 0.1875rem solid var(--border-color);
+}
+
+details[open] > p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.4;
+}

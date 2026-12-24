@@ -253,3 +253,26 @@ details[open] > p {
     font-size: 0.92rem;
     line-height: 1.4;
 }
+
+.collection-range {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-1);
+    font-family: var(--font-mono);
+    font-size: var(--space-2);
+    color: var(--text-color-muted);
+    margin: 0;
+}
+
+details audio,
+details video {
+    width: 100%;
+    max-width: 100%;
+    border-radius: var(--space-1);
+}
+
+details video {
+    height: auto;
+    background-color: var(--bg-color);
+}

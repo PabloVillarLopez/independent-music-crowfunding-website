@@ -147,3 +147,18 @@ nav a:hover {
     color: var(--primary-color-contrast);
     text-decoration: none;
 }
+
+footer {
+    margin-top: auto;
+    border-top: 0.0625rem solid var(--border-color);
+    text-align: center;
+    color: var(--text-color-muted);
+}
+
+footer p {
+    margin: 0 0 var(--space-1);
+}
+
+footer p:last-child {
+    margin-bottom: 0;
+}

@@ -162,3 +162,16 @@ footer p {
 footer p:last-child {
     margin-bottom: 0;
 }
+
+/*Main*/
+
+main {
+    width: 100%;
+    max-width: 82rem;
+    margin: 0 auto;
+    display: grid;
+    padding: var(--space-4) var(--space-3) var(--space-5);
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    align-items: start;
+}

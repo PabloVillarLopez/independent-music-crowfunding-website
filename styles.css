@@ -405,3 +405,30 @@ fieldset.options-row label {
     margin: 0;
     white-space: nowrap;
 }
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border-radius: 0.4rem;
+    border: 0.0625rem solid var(--border-color);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-sans);
+    font-size: var(--space-3);
+    line-height: 1.4;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--primary-color);
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0;
+    flex: 0 0 auto;
+}

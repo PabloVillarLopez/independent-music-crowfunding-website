@@ -222,6 +222,7 @@ details[open] {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.65rem;
     align-items: center;
+    justify-items: stretch;
 }
 
 details[open] > summary,
@@ -282,6 +283,10 @@ details progress {
     grid-row: auto;
     height: 0.95rem;
     appearance: none;
+    justify-self: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     border: 0.0625rem solid var(--border-color);
     border-radius: 999rem;
     background-color: var(--bg-color);
@@ -298,4 +303,11 @@ details progress::-webkit-progress-value {
 
 details progress::-moz-progress-bar {
     background-color: var(--primary-color);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--surface-color);
+    border: 0.0625rem solid var(--border-color);
 }

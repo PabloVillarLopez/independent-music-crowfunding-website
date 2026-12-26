@@ -198,6 +198,30 @@ main > section > h3 {
     margin: 0;
 }
 
+main > section.info-section,
+main > section.table-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+main > section.info-section > h2,
+main > section.info-section > p {
+    margin: 0;
+}
+
+main > section.info-section > p {
+    max-width: 65ch;
+    color: var(--text-color-muted);
+}
+
+main > section.table-info {
+    padding: 0;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+}
+
 details {
     min-width: 0;
     background-color: var(--surface-color-alt);

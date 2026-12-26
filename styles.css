@@ -432,3 +432,14 @@ input[type="radio"] {
     margin: 0;
     flex: 0 0 auto;
 }
+
+textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: var(--secondary-color);
+}

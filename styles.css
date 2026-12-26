@@ -443,3 +443,22 @@ select:hover,
 textarea:hover {
     border-color: var(--secondary-color);
 }
+
+button[type="submit"],
+input[type="submit"] {
+    justify-self: start;
+    padding: 0.75rem 1.5rem;
+    border: 0;
+    border-radius: var(--radius);
+    background-color: var(--primary-color);
+    color: var(--primary-color-contrast);
+    font-family: var(--font-sans);
+    font-size: var(--space-3);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    filter: brightness(1.08);
+}

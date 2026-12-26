@@ -276,3 +276,26 @@ details video {
     height: auto;
     background-color: var(--bg-color);
 }
+
+details progress {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    height: 0.95rem;
+    appearance: none;
+    border: 0.0625rem solid var(--border-color);
+    border-radius: 999rem;
+    background-color: var(--bg-color);
+    overflow: hidden;
+}
+
+details progress::-webkit-progress-bar {
+    background-color: var(--bg-color);
+}
+
+details progress::-webkit-progress-value {
+    background-color: var(--primary-color);
+}
+
+details progress::-moz-progress-bar {
+    background-color: var(--primary-color);
+}

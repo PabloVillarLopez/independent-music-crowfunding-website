@@ -311,3 +311,27 @@ table {
     background-color: var(--surface-color);
     border: 0.0625rem solid var(--border-color);
 }
+
+caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: var(--space-2);
+}
+
+th, td {
+    padding: 0.75rem 0.9rem;
+    border: 0.0625rem solid var(--border-color);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+thead th {
+    background-color: var(--surface-color-alt);
+}
+
+tbody th {
+    font-family: var(--font-mono);
+    font-weight: 600;
+}

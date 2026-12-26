@@ -377,3 +377,31 @@ fieldset {
     gap: var(--space-2);
     background-color: var(--surface-color-alt);
 }
+
+fieldset > legend {
+    width: 100%;
+    padding: 0 var(--space-1);
+    margin-bottom: var(--space-1);
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+fieldset.options-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-4);
+}
+
+fieldset.options-row > legend {
+    width: 100%;
+    margin-bottom: var(--space-1);
+}
+
+fieldset.options-row label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+    white-space: nowrap;
+}

@@ -222,6 +222,16 @@ main > section.table-info {
     border-radius: 0;
 }
 
+main > section.form-section {
+    grid-column: 1 / -1;
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-inline: auto;
+}
+
 details {
     min-width: 0;
     background-color: var(--surface-color-alt);

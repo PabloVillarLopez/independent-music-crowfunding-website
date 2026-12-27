@@ -472,3 +472,45 @@ button[type="submit"]:hover,
 input[type="submit"]:hover {
     filter: brightness(1.08);
 }
+
+@media (min-width: 48rem) {
+    main > section.category-section:has(> details:only-of-type) {
+        display: block;
+        width: 100%;
+    }
+
+    main > section.category-section:has(> details:only-of-type) > h3 {
+        margin-bottom: var(--space-2);
+    }
+
+    main > section.category-section:has(> details:only-of-type) > details,
+    main > section.category-section:has(> details:only-of-type) > details[open] {
+        display: block;
+        width: 100%;
+        max-width: none;
+        column-count: 3;
+        column-gap: 1.5rem;
+    }
+
+    main > section.category-section:has(> details:only-of-type) > details[open] > summary {
+        column-span: all;
+        margin-left: 0;
+        margin-bottom: 0.75rem;
+    }
+
+    main > section.category-section:has(> details:only-of-type) > details[open] > :not(summary) {
+        break-inside: avoid;
+        margin-bottom: 0.65rem;
+    }
+
+    main > section.category-section:has(> details:only-of-type) > details[open] > img {
+        width: 8rem;
+        height: 8rem;
+        margin: 0 auto 0.5rem;
+    }
+
+    main > section.category-section:has(> details:only-of-type) > details[open] > :is(audio, video, progress) {
+        width: 100%;
+        max-width: 100%;
+    }
+}
